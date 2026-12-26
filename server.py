@@ -1,0 +1,2 @@
+#Sunucu programi
+import socket
